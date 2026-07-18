@@ -1,18 +1,18 @@
-function showAlert() {
-    Swal.fire({
-  title: "Custom width, padding, color, background.",
-  width: 600,
-  padding: "3em",
-  color: "#716add",
-  background: "#fff url(/images/trees.png)",
-  backdrop: `
-    rgba(0,0,123,0.4)
-    url("/images/nyan-cat.gif")
-    left top
-    no-repeat
-  `
-});
-}
+// function showAlert() {
+//     Swal.fire({
+//   title: "Custom width, padding, color, background.",
+//   width: 600,
+//   padding: "3em",
+//   color: "#716add",
+//   background: "#fff url(/images/trees.png)",
+//   backdrop: `
+//     rgba(0,0,123,0.4)
+//     url("/images/nyan-cat.gif")
+//     left top
+//     no-repeat
+//   `
+// });
+// }
 
 const customerList=[];
 customerList.push(1);
@@ -62,15 +62,38 @@ const productList=[
 // }
 // console.log(sample("Hello World!"));
 
-let getSum=(num1, num2) => num1 + num2;
-console.log(getSum(5, 10));
+// let getSum=(num1, num2) => num1 + num2;
+// console.log(getSum(5, 10));
 
-let sample= txtValue => txtValue;
-console.log(sample("Hello World!"));
+// let sample= txtValue => txtValue;
+// console.log(sample("Hello World!"));
 
-for (product of productList) {
-    console.log(product);
-}
-productList.forEach(product => {
-    console.log(product);
-});
+// for (product of productList) {
+//     console.log(product);
+// }
+// productList.forEach(product => {
+//     console.log(product);
+// });
+
+const latterList=["B","A","D","C"];
+let sortAr=latterList.toSorted();
+console.log(sortAr);
+
+const employeeSalary=[75000,35000,45000,54000];
+let newSalaryArry = employeeSalary.map(salary=>salary*2);
+console.log(newSalaryArry);
+
+const studentList=[
+    {name:"John", grade:9},
+    {name:"Jane", grade:8},
+    {name:"Jim", grade:9},
+    {name:"Jill", grade:9}
+];
+let student=studentList.find(student=>student.grade==9);
+console.log(student);
+
+fetch("/customers.json")
+    .then(response => response.json())
+    .then(data => {
+        console.log(data);
+    })
